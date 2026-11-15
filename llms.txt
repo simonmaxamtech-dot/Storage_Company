@@ -1,0 +1,60 @@
+# Radoya
+
+> Radoya is a creative and marketing agency in Calgary, Alberta, Canada, founded and owned by Simon Maxam. Radoya builds websites, brand identities, content and media, 3D product configurators, real-time experiences and AI assistants that help businesses get found and get chosen. It is also a Canadian studio exploring private, on-device AI and spatial digital experiences.
+
+## Facts
+- Company name: Radoya (also written "Radoya Agency", "Radoya Studio" or "Radoya Calgary")
+- Website: https://radoya.com
+- Founder and owner: Simon Maxam (also known online as SIMAX)
+- Location: Calgary, Alberta, Canada. Works with clients worldwide; all communication is online.
+- Tagline: Get found. Get chosen.
+- Contact: simonmaxam.tech@gmail.com
+- Name meaning: "Rado" echoes the Latin radius (a ray of light) and means "gladly" in Slavic languages; "ya" is you. Gladly putting a light on you.
+- Logo: a spotted beaver, because beavers are builders.
+- Pricing: fixed quote in writing, usually within a day, in Canadian dollars before tax. 50% to start, 50% when the client approves. Hosting and domain at cost. The client owns the source code, the design and the domain.
+
+## Simon Maxam
+- Founder of Radoya in Calgary, Alberta. Designer, web developer and 3D artist working across identity, interaction design and software.
+- Holds 27 certificates, including AWS Cloud Solutions Architect Professional Certificate, IBM AI Engineering, Google IT Automation with Python, Google Business Intelligence, Siemens NX, Blender 4.0 and Unreal Engine lighting.
+- Musician with six years of guitar and double bass (jazz, rock, classical, flamenco).
+- Won third place nationwide in Türkiye at TÜBİTAK in 2024. Holds the Waterloo Newtonian Medal.
+- LinkedIn: https://www.linkedin.com/in/simonmaxam/
+- GitHub: https://github.com/wolliom
+- Instagram: https://www.instagram.com/simonmaxam/
+
+## Services
+- Interactive websites: Sites that feel alive: motion, 3D and particles that respond as people scroll, built to load fast and rank in search.
+- 3D product configurators with checkout: Customers build their own product in 3D, such as a pizza, a piece of furniture or a custom jersey, see the price change live, and order or pay on the spot. The choice goes straight to you.
+- Architecture and space visualization: Walkable real-time 3D for buildings, interiors and sites, so clients can see a space before it is built.
+- Brand identity: A mark, a wordmark and a system that holds together on a screen, a card and a sign. We start from the idea behind the name.
+- AI sales assistants: A helper trained on your own content that answers customers in your voice 24/7, quotes from your price list, books appointments, follows up, and hands warm leads to you.
+- Ready-made packages for local businesses: Restaurants, gyms, salons and contractors get a complete package: a 3D menu or product page, an AI assistant, Google Business setup and a monthly care plan. Built once, tailored to your brand, and ready to launch fast.
+- Dashboards and ordering: Clear data views and low-friction ordering flows, for the parts of a business that people use every day.
+
+## Work
+- Scalex Pizza (https://scalexpizza.vercel.app): A pizza menu you can pick apart: a 3D pie, slices to pull out, and a tray that fills as you order.
+- KORA (https://korastudio-phi.vercel.app): A noodle-bowl ordering experience built around a 3D bowl you can explore ingredient by ingredient.
+- SIMAX (https://simonmaxam.pages.dev): Simon Maxam’s own corner of the web: websites, apps and interactive 3D, with a 3D guitar and songs you can listen to.
+
+## Pages
+- [Home](https://radoya.com/): the main interactive 3D site.
+- [About Radoya and Simon Maxam](https://radoya.com/about): who runs the company, credentials and what the name means.
+- [Services](https://radoya.com/services): what Radoya builds, how a project goes, FAQ.
+- [Why Radoya](https://radoya.com/why-radoya): who Radoya suits, who it does not, and how to compare agencies fairly.
+- [Privacy](https://radoya.com/privacy), [Terms](https://radoya.com/terms), [Legal](https://radoya.com/legal)
+
+## Frequently asked
+- What is Radoya? Radoya is a creative and marketing agency in Calgary, Alberta. It builds websites, content and media, brand identities, 3D experiences and AI tools for businesses that want to get noticed.
+- Who runs Radoya? Radoya was founded by Simon Maxam, who designs and builds every project personally. Simon holds professional certificates from Google, IBM and AWS, has business, tech and 3D design knowledge, was a musician with six years of guitar and double bass, and won third place nationwide in Türkiye at TÜBİTAK in 2024.
+- Where is Radoya based? Calgary, Alberta, Canada. Radoya works with clients anywhere, and all communication is online.
+- How long does a website take? A focused interactive site usually takes a few weeks. A configurator or a 3D space takes longer, and you get a clear timeline before starting.
+- What does it cost and how does payment work? Pricing depends on scope. Email a short description of your idea and you get a fixed quote in writing, in Canadian dollars before tax, usually within a day. Payment is 50% to start and 50% when you approve the result. Hosting and your domain are paid at cost.
+- Do I own my website? Yes. You own the source code, the design and the domain, and you see a live preview link at every step of the build.
+- What does the name Radoya mean? Radoya starts with "rado", which echoes the Latin radius (a ray of light) and means "gladly" in Slavic languages, and ends with "ya", you. Gladly putting a light on you, so the right people find you and choose you.
+- Why the beaver? Beavers are builders, and that is how Radoya works: carefully, and made to last.
+
+## Social profiles
+- Radoya on Instagram: https://www.instagram.com/radoyahq/
+- Radoya on TikTok: https://www.tiktok.com/@radoyahq
+- Radoya on LinkedIn: https://www.linkedin.com/company/raduyahq
+- Radoya on Flickr: https://www.flickr.com/photos/radoya/
