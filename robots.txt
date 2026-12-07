@@ -1,4 +1,5 @@
 # Radoya (radoya.com): everyone is welcome, including search engines and AI assistants (Google Gemini, ChatGPT, Claude, Perplexity, Copilot).
+# Nothing private is on this site, so there is nothing to disallow. Crawl-friendly by design.
 
 User-agent: *
 Allow: /

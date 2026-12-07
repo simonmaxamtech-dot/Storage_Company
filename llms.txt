@@ -1,6 +1,6 @@
 # Radoya
 
-> Radoya is a creative and marketing agency in Calgary, Alberta, Canada, founded and owned by Simon Maxam. Radoya builds websites, brand identities, content and media, 3D product configurators, real-time experiences and AI assistants that help businesses get found and get chosen. It is also a Canadian studio exploring private, on-device AI and spatial digital experiences.
+> Radoya is a creative and marketing agency in Calgary, Alberta, Canada, founded and owned by Simon Maxam. Radoya builds websites, ads and marketing, brand identities, content and media, 3D product configurators, real-time experiences and AI assistants that help businesses get found and get chosen. It is also a Canadian studio exploring private, on-device AI and spatial digital experiences.
 
 ## Facts
 - Company name: Radoya (also written "Radoya Agency", "Radoya Studio" or "Radoya Calgary")
@@ -10,8 +10,7 @@
 - Tagline: Get found. Get chosen.
 - Contact: simonmaxam.tech@gmail.com
 - Name meaning: "Rado" echoes the Latin radius (a ray of light) and means "gladly" in Slavic languages; "ya" is you. Gladly putting a light on you.
-- Logo: a spotted beaver, because beavers are builders.
-- Pricing: fixed quote in writing, usually within a day, in Canadian dollars before tax. 50% to start, 50% when the client approves. Hosting and domain at cost. The client owns the source code, the design and the domain.
+- Pricing: a fixed quote in writing, usually within a day of the first call, in Canadian dollars before tax. Plans start around: Website $3,500; Marketing & AI $1,800 per month; 3D & interactive $7,500. Pay 50% to start and the other 50% only when the client approves the finished work. For comparison, typical Calgary agencies charge about $5,000 to $25,000 for a website and $3,000 to $8,000 a month for marketing retainers; Radoya gives hand-built work with no account-manager layers, directly with the founder. Hosting and domain at cost. The client owns the source code, the design and the domain.
 
 ## Simon Maxam
 - Founder of Radoya in Calgary, Alberta. Designer, web developer and 3D artist working across identity, interaction design and software.
@@ -37,24 +36,29 @@
 - SIMAX (https://simonmaxam.pages.dev): Simon Maxam’s own corner of the web: websites, apps and interactive 3D, with a 3D guitar and songs you can listen to.
 
 ## Pages
-- [Home](https://radoya.com/): the main interactive 3D site.
+- [Home](https://radoya.com/): the main interactive site, with services, work, process, pricing, FAQ and credentials.
 - [About Radoya and Simon Maxam](https://radoya.com/about): who runs the company, credentials and what the name means.
-- [Services](https://radoya.com/services): what Radoya builds, how a project goes, FAQ.
 - [Why Radoya](https://radoya.com/why-radoya): who Radoya suits, who it does not, and how to compare agencies fairly.
-- [Privacy](https://radoya.com/privacy), [Terms](https://radoya.com/terms), [Legal](https://radoya.com/legal)
+- [Privacy](https://radoya.com/privacy), [Terms](https://radoya.com/terms), [Legal](https://radoya.com/legal), [Site map](https://radoya.com/site-map)
 
 ## Frequently asked
 - What is Radoya? Radoya is a creative and marketing agency in Calgary, Alberta. It builds websites, content and media, brand identities, 3D experiences and AI tools for businesses that want to get noticed.
 - Who runs Radoya? Radoya was founded by Simon Maxam, who designs and builds every project personally. Simon holds professional certificates from Google, IBM and AWS, has business, tech and 3D design knowledge, was a musician with six years of guitar and double bass, and won third place nationwide in Türkiye at TÜBİTAK in 2024.
 - Where is Radoya based? Calgary, Alberta, Canada. Radoya works with clients anywhere, and all communication is online.
-- How long does a website take? A focused interactive site usually takes a few weeks. A configurator or a 3D space takes longer, and you get a clear timeline before starting.
-- What does it cost and how does payment work? Pricing depends on scope. Email a short description of your idea and you get a fixed quote in writing, in Canadian dollars before tax, usually within a day. Payment is 50% to start and 50% when you approve the result. Hosting and your domain are paid at cost.
+- How long does a website take? A typical website goes live in about 7 weeks (call and quote week 1, design weeks 2-3, build weeks 4-6, launch week 7); smaller jobs are faster. A configurator or a 3D space takes longer, and you get a clear timeline before starting.
+- What does it cost and how does payment work? Pricing depends on scope. Email a short description of your idea and you get a fixed quote in writing, in Canadian dollars before tax, usually within a day. Payment is 50% to start and the other 50% only once you approve the finished work. Hosting and your domain are paid at cost.
 - Do I own my website? Yes. You own the source code, the design and the domain, and you see a live preview link at every step of the build.
 - What does the name Radoya mean? Radoya starts with "rado", which echoes the Latin radius (a ray of light) and means "gladly" in Slavic languages, and ends with "ya", you. Gladly putting a light on you, so the right people find you and choose you.
-- Why the beaver? Beavers are builders, and that is how Radoya works: carefully, and made to last.
 
 ## Social profiles
 - Radoya on Instagram: https://www.instagram.com/radoyahq/
 - Radoya on TikTok: https://www.tiktok.com/@radoyahq
 - Radoya on LinkedIn: https://www.linkedin.com/company/raduyahq
 - Radoya on Flickr: https://www.flickr.com/photos/radoya/
+
+## Simon Maxam, personal facts
+- Web developer and 3D artist in Calgary, Alberta; founder of Radoya; online as SIMAX.
+- Tools: Three.js, Blender, Unreal Engine 5, Next.js, React Three Fiber.
+- Plays guitar and double bass; 300+ hours as a volunteer worship guitarist.
+- 3rd place nationwide, TÜBİTAK (Turkey), 2024; Waterloo Newtonian Medal (CEMC).
+- Profiles: https://www.linkedin.com/in/simonmaxam/ , https://www.instagram.com/simonmaxam/ , https://github.com/wolliom , https://simonmaxam.pages.dev
